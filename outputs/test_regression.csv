@@ -1,0 +1,6 @@
+model,rmse,mae,r2
+Baseline: average spend,405.865,255.5,-0.003
+Baseline: repeat last 90 days,375.12,179.27,0.143
+Linear regression,318.211,165.072,0.383
+Decision tree,323.614,164.103,0.362
+Random forest,314.055,159.029,0.399

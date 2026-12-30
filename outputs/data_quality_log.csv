@@ -1,0 +1,13 @@
+table,issue,rows_affected,action
+customers,Exact duplicate rows,100,Removed
+products,Exact duplicate rows,0,Removed
+purchases,Exact duplicate rows,591,Removed
+customers,Impossible age (0 or 150),50,Set to missing
+customers,Inconsistent gender labels,698,Standardised
+customers,Missing age,346,Kept; imputed inside model pipeline
+customers,Missing gender,150,Kept; imputed inside model pipeline
+customers,Missing income_band,400,Kept; imputed inside model pipeline
+purchases,Inconsistent category casing,5919,Standardised
+purchases,Mixed date formats,4735,Converted to ISO dates
+purchases,Missing unit price,710,Filled from product list price
+purchases,Negative quantity,118,Sign corrected

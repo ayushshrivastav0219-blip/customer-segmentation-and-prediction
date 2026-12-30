@@ -1,0 +1,7 @@
+model,accuracy,precision,recall,f1,roc_auc
+Baseline: majority class,0.617,0.0,0.0,0.0,0.5
+Baseline: bought in last 90 days,0.787,0.733,0.698,0.715,0.77
+Logistic regression,0.793,0.723,0.742,0.733,0.878
+Decision tree,0.793,0.748,0.693,0.719,0.878
+Random forest,0.796,0.733,0.734,0.733,0.881
+Gradient boosting,0.798,0.724,0.763,0.743,0.883
